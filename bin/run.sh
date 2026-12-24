@@ -7,4 +7,4 @@
 # ./bin/run.sh two-fer ~/folder/to/solution/input ~/folder/to/representer/output
 
 # node -r esm -r module-alias/register ./dist/represent.js "$@"
-node ./src/representer.js "$@"
+node --no-experimental-global-navigator ./src/representer.js "$@"
